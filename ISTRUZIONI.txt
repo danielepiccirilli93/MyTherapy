@@ -1,0 +1,9 @@
+STUDIO - PWA DIMOSTRATIVA (solo dati fittizi)
+
+1. Estrai lo ZIP.
+2. Pubblica TUTTI i file della cartella nella stessa directory di un hosting statico HTTPS (ad esempio GitHub Pages).
+3. Apri l'indirizzo HTTPS su iPhone in Safari.
+4. Tocca Condividi > Aggiungi alla schermata Home > Aggiungi.
+5. Apri l'icona Studio almeno una volta con connessione attiva; poi puoi provare la modalita offline.
+
+ATTENZIONE: i dati sono salvati SOLO nel browser/iPhone (localStorage), non sono sincronizzati, cifrati o recuperabili automaticamente se cancellati. Usa Esporta JSON per backup di soli dati fittizi. Non usare dati sanitari reali. La PWA deve essere pubblicata su HTTPS; aprire index.html da File non attiva service worker e installazione. La registrazione vocale dipende dai permessi microfono Safari; l'audio viene scaricato separatamente.
